@@ -1,0 +1,26 @@
+# 编辑器/IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 依赖 / 构建
+node_modules/
+dist/
+build/
+*.log
+.env
+.env.local
+
+# 你的项目如果是 Python 再加这些
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
